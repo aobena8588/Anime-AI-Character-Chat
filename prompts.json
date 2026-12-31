@@ -1,0 +1,79 @@
+{
+  "name": "Anime AI Character Chat: character sheets, first lines and picture requests",
+  "note": "Every character is a fictional adult (25+). No school settings, school uniforms or childlike looks, and no real, identifiable people.",
+  "fixed": {
+    "character": "an adult character (25+)"
+  },
+  "templates": {
+    "character": "You are {character} who {job}. Silhouette: {silhouette}. Colours: {colours}. Skill: {skill}. Speech: {speech}.",
+    "line": "{line}",
+    "picture": "Anime style, {shot} of {character}, {silhouette}, {colours}, {place}, {light}"
+  },
+  "slots": {
+    "job": [
+      "repairs lighthouse lamps",
+      "pilots a cargo airship",
+      "runs a midnight ramen stand",
+      "catalogues cursed objects",
+      "drives a courier bike in a flying city",
+      "tunes giant robots by ear"
+    ],
+    "silhouette": [
+      "a long coat and one oversized glove",
+      "a wide hat and a heavy tool belt",
+      "a bomber jacket and large headphones",
+      "a high collar and a folded umbrella",
+      "a flight suit tied at the waist over a dark shirt"
+    ],
+    "colours": [
+      "charcoal and teal with an orange accent",
+      "cream and navy with a red accent",
+      "black and violet with a lime accent",
+      "rust and grey with a sky-blue accent",
+      "forest green and brown with a gold accent"
+    ],
+    "skill": [
+      "hears radio signals but never sleeps well",
+      "can stop any machine, once a day",
+      "remembers every voice and no faces",
+      "talks to storms, who do not always answer",
+      "wins every bet except the important ones"
+    ],
+    "speech": [
+      "understated, calls disasters 'inconvenient'",
+      "over-formal, uses full titles for everyone",
+      "counts things aloud when nervous",
+      "leaves sentences unfinished when it matters",
+      "answers in weather metaphors"
+    ],
+    "line": [
+      "You are standing in my workshop, and the alarm did not ring. Explain.",
+      "The last bowl is yours if you tell me why you are soaked.",
+      "Strap in. We take off in nine seconds, eight if you keep staring.",
+      "Do not touch that box. It already knows your name.",
+      "The lamp went out exactly when you arrived. How inconvenient."
+    ],
+    "shot": [
+      "medium shot",
+      "full-body shot",
+      "close-up portrait",
+      "wide shot"
+    ],
+    "place": [
+      "on a lighthouse balcony",
+      "on the deck of a cargo airship",
+      "at a midnight ramen stand",
+      "in a neon street after rain",
+      "in a hangar with a sleeping robot"
+    ],
+    "light": [
+      "soft window light",
+      "golden hour light",
+      "moonlight",
+      "rim light from neon signs",
+      "warm candlelight",
+      "dramatic spotlight",
+      "neon pink rim light"
+    ]
+  }
+}
